@@ -33,6 +33,25 @@ def _has(words, text) -> list[str]:
     return [w for w in words if re.search(r"\b" + re.escape(w.lower()) + r"\b", text)]
 
 
+_COLOUR_WORDS = None
+
+
+def title_key(store: str, title: str, colours: list[str]) -> tuple[str, str]:
+    """Same product in another colourway -> same key (store + title without colour words / colour codes)."""
+    global _COLOUR_WORDS
+    if _COLOUR_WORDS is None:
+        from .classify import COLOURS
+        _COLOUR_WORDS = re.compile(r"\b(" + "|".join(sorted(map(re.escape, COLOURS), key=len, reverse=True)) +
+                                   r"|dark|light|deep|pale|melange|heather)\b")
+    t = title.strip()
+    code = re.match(r"^([A-Z0-9]{3,})-[A-Z.]{1,5}$", t)  # Bear House style "ZIROM-BK"
+    if code:
+        return store, code.group(1).lower()
+    t = _COLOUR_WORDS.sub(" ", norm(t))
+    t = re.sub(r"[|:/,\-–]+", " ", t)
+    return store, re.sub(r"\s+", " ", t).strip()
+
+
 def hard_filter(item: dict, profile: dict, seen: set[str], learned_sizes: dict) -> tuple[bool, str]:
     st = profile.get("style", {})
     q = profile.get("quality", {})
@@ -163,11 +182,16 @@ def rank(items: list[dict], profile: dict, plan: dict, history: dict, groups: li
     seen = set(history["items"].keys()) | {v.get("url", "").split("?")[0].rstrip("/") for v in history["items"].values()}
     learned = history.get("learned", {})
     rejected: Counter = Counter()
+    shown_styles = {title_key(v.get("store", ""), v.get("title", ""), v.get("colours") or [])
+                    for v in history["items"].values()}
     ok = []
     for it in items:
         good, why = hard_filter(it, profile, seen, learned.get("sizes", {}))
         if not good:
             rejected[why.split(":")[0]] += 1
+            continue
+        if title_key(it["store"], it["title"], it.get("colours") or []) in shown_styles:
+            rejected["other colour of a shown item"] += 1
             continue
         if groups and it["group"] not in groups:
             rejected["other group"] += 1

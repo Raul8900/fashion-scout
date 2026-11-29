@@ -60,6 +60,21 @@
       "thread_id": "1a21d6983c3ebcfd",
       "message_id": "1a21d6983c3ebcfd",
       "feedback_done": false
+    },
+    {
+      "run_id": "2026-11-29",
+      "date": "2026-11-29",
+      "focus": "layers",
+      "picks": [
+        "www.fugazee.com:6971990507607",
+        "www.wrogn.com:15403322966317",
+        "www.snitch.co.in:10395052867746",
+        "thebearhouse.com:8140414320891",
+        "www.thehouseofrare.com:7633809178695"
+      ],
+      "thread_id": "1a2254d04b77d2cc",
+      "message_id": "1a2254d04b77d2cc",
+      "feedback_done": false
     }
   ],
   "items": {
@@ -446,6 +461,95 @@
       "verdict": null,
       "size_label": "M",
       "times_shown": 1
+    },
+    "www.fugazee.com:6971990507607": {
+      "url": "https://www.fugazee.com/products/denim-washed-cord-shacket",
+      "title": "Denim Washed Cord Shacket",
+      "store": "Fugazee",
+      "category": "overshirt",
+      "colours": [],
+      "price_at_pick": 669.0,
+      "last_price": 669.0,
+      "image": "https://cdn.shopify.com/s/files/1/2343/5149/files/Main_702cd05b-4e43-4250-a4be-edb69d08c71b.jpg?v=1764315379",
+      "run_id": "2026-11-29",
+      "pick_no": 1,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
+    },
+    "www.wrogn.com:15403322966317": {
+      "url": "https://www.wrogn.com/products/textured-oversized-fit-knitted-sweater-charcoal-wsw02fsos1086w",
+      "title": "Textured Oversized Fit Knitted Sweater | Charcoal",
+      "store": "Wrogn",
+      "category": "sweater",
+      "colours": [
+        "charcoal"
+      ],
+      "price_at_pick": 1800.0,
+      "last_price": 1800.0,
+      "image": "https://cdn.shopify.com/s/files/1/0818/0305/1309/files/1_b027367d-a68d-4cb5-8927-eaf620dfacc7.webp?v=1791547095",
+      "run_id": "2026-11-29",
+      "pick_no": 2,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
+    },
+    "www.snitch.co.in:10395052867746": {
+      "url": "https://www.snitch.co.in/products/regular-fit-zipper-washed-jacket-4jk0064-04",
+      "title": "Regular Fit Zipper Bomber Jacket",
+      "store": "Snitch",
+      "category": "jacket",
+      "colours": [
+        "white"
+      ],
+      "price_at_pick": 2299.0,
+      "last_price": 2299.0,
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/1_bd897e7b-f4fb-4c17-8e97-6a6c26f56411.jpg?v=1794848482",
+      "run_id": "2026-11-29",
+      "pick_no": 3,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
+    },
+    "thebearhouse.com:8140414320891": {
+      "url": "https://thebearhouse.com/products/hepha",
+      "title": "Hepha",
+      "store": "The Bear House",
+      "category": "blazer",
+      "colours": [
+        "blue"
+      ],
+      "price_at_pick": 2273.0,
+      "last_price": 2273.0,
+      "image": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-HEPHA-BL_1.jpg?v=1753867007",
+      "run_id": "2026-11-29",
+      "pick_no": 4,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "42",
+      "times_shown": 1
+    },
+    "www.thehouseofrare.com:7633809178695": {
+      "url": "https://www.thehouseofrare.com/products/kenza-2-0-mens-mocassin-light-taupe",
+      "title": "Rarez Mens Kenza 2.0 Light Taupe Suede Mocassin",
+      "store": "Rare Rabbit",
+      "category": "loafers",
+      "colours": [
+        "taupe",
+        "brown"
+      ],
+      "price_at_pick": 6749.0,
+      "last_price": 6749.0,
+      "image": "https://cdn.shopify.com/s/files/1/0752/6435/files/KENZA2.0TAUPE_2.webp?v=1793795717",
+      "run_id": "2026-11-29",
+      "pick_no": 5,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "9",
+      "times_shown": 1
     }
   },
   "learned": {
@@ -453,7 +557,7 @@
     "weights": {}
   },
   "rotation": {
-    "index": 3
+    "index": 4
   },
   "taste_notes": []
 }

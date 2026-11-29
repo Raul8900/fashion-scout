@@ -49,6 +49,16 @@ class Capsule(unittest.TestCase):
         self.assertIn("overshirt", h["capsule"])
 
 
+class Colourways(unittest.TestCase):
+    def test_title_key(self):
+        from scout.rank import title_key
+        a = title_key("Levi's India", "Men's Beige Relaxed Straight Fit Mid Rise Chinos", ["beige"])
+        b = title_key("Levi's India", "Men's Dark Blue Relaxed Straight Fit Mid Rise Chinos", ["blue"])
+        self.assertEqual(a, b)
+        self.assertEqual(title_key("The Bear House", "ZIROM-BK", []), title_key("The Bear House", "ZIROM-LT.BL", []))
+        self.assertNotEqual(a, title_key("Levi's India", "Men's Beige Slim Fit Chinos", ["beige"]))
+
+
 class Classify(unittest.TestCase):
     def test_categories(self):
         c = classify.categorize
