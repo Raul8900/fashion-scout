@@ -131,6 +131,12 @@ def score(item: dict, profile: dict, plan: dict, learned: dict, ref_price: dict[
     loose = _has(fit.get("prefer", []), text)
     tight = _has(fit.get("soft_avoid", []), title + " " + norm(" ".join(item.get("tags", []))))
     br["fit"] = round(min(1.0, 0.5 * len(loose)) - 1.2 * min(1, len(tight)), 2)
+    # Soft colour guidance from the profile (skin tone); never a filter.
+    cols = item.get("colours") or []
+    main = cols[0] if cols else ""
+    br["colour"] = (0.6 if main in st.get("colours_prefer", []) else
+                    -1.0 if (main in st.get("colours_soft_avoid", []) or
+                             _has(st.get("colours_soft_avoid", []), title)) else 0.0)
     if tight:
         notes.append("cut: " + tight[0])
 

@@ -6,10 +6,10 @@
 [me]
 section = "men"
 climate = "north-india"        # north-india | humid-coastal | mild-plateau
-height_cm = 170
+height_cm = 172                 # 5'7"-5'8"
 weight_kg = 71
 build = "average"
-notes = "Likes clothes a bit loose; never tight. Sits between M and L depending on brand and cut."
+notes = "Likes clothes a bit loose; never tight. Sits between M and L depending on brand and cut. A bit skinny-fat: avoid anything clingy or that highlights chest or belly; fabric should drape (heavier cotton, 180+ GSM tees). Medium brown skin. Wears glasses."
 
 [sizes]
 # Ranges are fine: an item qualifies if ANY of these sizes is in stock, and the email says which.
@@ -34,7 +34,9 @@ avoid = ["skinny", "super skinny", "muscle fit", "extra slim", "super slim", "bo
 
 [style]
 vibes = ["minimal", "smart-casual", "streetwear"]
-# No colour preferences on purpose: colour never filters or scores.
+# Colour guidance (soft nudge, never a filter): earthy, muted and mid tones suit medium brown skin; washed-out pastels don't.
+colours_prefer = ["olive", "navy", "rust", "cream", "charcoal", "brown", "khaki", "maroon", "wine", "bottle green", "forest", "mustard", "tan", "camel", "grey", "stone", "teal", "indigo", "sage"]
+colours_soft_avoid = ["lavender", "lilac", "peach", "mint", "pink", "baby blue", "light pink", "powder blue", "pastel", "neon", "fluorescent"]
 # Hard dealbreakers (dropped):
 avoid = ["distressed", "ripped", "sequin", "satin", "shiny", "metallic", "anime", "marvel", "disney", "cartoon", "balaclava",
          "harry potter", "hedwig", "naruto", "pokemon", "star wars", "batman", "superman", "spider-man", "looney tunes", "friends tv"]
@@ -51,7 +53,28 @@ avoid_materials = ["acrylic", "pu leather", "faux leather"]
 [shopping]
 avoid_stores = []              # no brand preference on purpose
 picks_per_week = 5             # 4 focus picks + 1 wildcard
-mode = "build-from-scratch"    # fill data/capsule.json essentials first; pair picks with each other and with what's been bought
+mode = "fill-gaps"              # fill empty data/capsule.json essentials; never near-duplicate what's owned; pair with owned clothes
+owned_shoes = ["black Nike sneakers", "black Skechers sneakers"]
+
+# What the user already owns (29 Nov). Don't send near-duplicates; build outfits around these.
+[[owned]]
+item = "white shirt"
+[[owned]]
+item = "black shirt"
+[[owned]]
+item = "beige shirt"
+[[owned]]
+item = "denim-blue shirt"
+[[owned]]
+item = "checkered blue shirt"
+[[owned]]
+item = "black jeans"
+[[owned]]
+item = "mid-blue jeans"
+[[owned]]
+item = "beige trousers"
+[[owned]]
+item = "black Nike and Skechers sneakers"
 
 [delivery]
 email = "rahullko0@gmail.com"

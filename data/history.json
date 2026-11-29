@@ -75,6 +75,23 @@
       "thread_id": "1a2254d04b77d2cc",
       "message_id": "1a2254d04b77d2cc",
       "feedback_done": false
+    },
+    {
+      "run_id": "2026-11-29-2",
+      "date": "2026-11-29",
+      "focus": "gap edit (tees, office, date night)",
+      "picks": [
+        "www.andamen.com:9323190354133",
+        "www.nobero.com:15236499374246",
+        "www.blackberrys.com:10604330320037",
+        "www.nobero.com:15890358993062",
+        "www.campussutra.com:9634128986370",
+        "www.levi.in:15343104983330",
+        "www.thehouseofrare.com:9173010022471"
+      ],
+      "thread_id": "1a2284e3983a386e",
+      "message_id": "1a2284e3983a386e",
+      "feedback_done": false
     }
   ],
   "items": {
@@ -550,6 +567,138 @@
       "verdict": null,
       "size_label": "9",
       "times_shown": 1
+    },
+    "www.andamen.com:9323190354133": {
+      "url": "https://www.andamen.com/products/pepper-brown-supima-cotton-crewneck",
+      "title": "Pepper Brown Supima Cotton Crewneck",
+      "store": "Andamen",
+      "category": "tshirt",
+      "colours": [
+        "brown"
+      ],
+      "price_at_pick": 2625.0,
+      "last_price": 2625.0,
+      "image": "https://cdn.shopify.com/s/files/1/0618/3183/9957/files/01_3f5551e9-fd20-4853-84d3-944b5cd76d2a.jpg?v=1775642998",
+      "run_id": "2026-11-29-2",
+      "pick_no": 1,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "M",
+      "times_shown": 1
+    },
+    "www.nobero.com:15236499374246": {
+      "url": "https://www.nobero.com/products/tipped-johnny-collar-polo",
+      "title": "Tipped Johnny Collar Polo",
+      "store": "Nobero",
+      "category": "polo",
+      "colours": null,
+      "price_at_pick": 799.0,
+      "last_price": 799.0,
+      "image": "https://cdn.shopify.com/s/files/1/0337/9413/0052/files/1_81_5296f2c6-4179-4ff9-bc33-c88ea4bb961c.jpg?v=1783954677",
+      "run_id": "2026-11-29-2",
+      "pick_no": 2,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
+    },
+    "www.blackberrys.com:10604330320037": {
+      "url": "https://www.blackberrys.com/products/grey-textured-shirt-refri",
+      "title": "Grey Textured Shirt - Refri",
+      "store": "Blackberrys",
+      "category": "shirt",
+      "colours": [
+        "grey"
+      ],
+      "price_at_pick": 2100.0,
+      "last_price": 2100.0,
+      "image": "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/ms015606g1_1.jpg?v=1784643456",
+      "run_id": "2026-11-29-2",
+      "pick_no": 3,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "40, 42",
+      "times_shown": 1
+    },
+    "www.nobero.com:15890358993062": {
+      "url": "https://www.nobero.com/products/men-s-relaxed-fit-cotton-twill-shacket-3",
+      "title": "Relaxed Fit Cotton Twill Shacket",
+      "store": "Nobero",
+      "category": "overshirt",
+      "colours": [
+        "green",
+        "chocolate",
+        "black",
+        "camel",
+        "brown"
+      ],
+      "price_at_pick": 1999.0,
+      "last_price": 1999.0,
+      "image": "https://cdn.shopify.com/s/files/1/0337/9413/0052/files/Dusty_Mauve.jpg?v=1794488929",
+      "run_id": "2026-11-29-2",
+      "pick_no": 4,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
+    },
+    "www.campussutra.com:9634128986370": {
+      "url": "https://www.campussutra.com/products/mens-brown-solid-trousers_csmsstr3565",
+      "title": "Brown Cotton Twill Lycra Pleated Stretchable Trouser",
+      "store": "Campus Sutra",
+      "category": "trousers",
+      "colours": [
+        "brown"
+      ],
+      "price_at_pick": 1299.0,
+      "last_price": 1299.0,
+      "image": "https://cdn.shopify.com/s/files/1/0457/8246/6720/files/CSMSSTR3565_1.jpg?v=1789471522",
+      "run_id": "2026-11-29-2",
+      "pick_no": 5,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "32",
+      "times_shown": 1
+    },
+    "www.levi.in:15343104983330": {
+      "url": "https://www.levi.in/products/mens-olive-green-wide-leg-fit-mid-rise-chinos-00bhg0000",
+      "title": "Men's Olive Green Wide Leg Fit Mid Rise Chinos",
+      "store": "Levi's India",
+      "category": "chinos",
+      "colours": [
+        "olive",
+        "green"
+      ],
+      "price_at_pick": 1649.0,
+      "last_price": 1649.0,
+      "image": "https://cdn.shopify.com/s/files/1/0805/5128/0930/files/OOBHG0000_09_Ai_20_1.png?v=1791370789",
+      "run_id": "2026-11-29-2",
+      "pick_no": 6,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "32",
+      "times_shown": 1
+    },
+    "www.thehouseofrare.com:9173010022471": {
+      "url": "https://www.thehouseofrare.com/products/buita-ss27-mens-shirt-light-rust",
+      "title": "Rare Rabbit Men's Buita-Ss27 Light Rust Cotton Spread Collar Regular Fit Plain Shirt",
+      "store": "Rare Rabbit",
+      "category": "shirt",
+      "colours": [
+        "rust",
+        "purple",
+        "red",
+        "navy"
+      ],
+      "price_at_pick": 3599.0,
+      "last_price": 3599.0,
+      "image": "https://cdn.shopify.com/s/files/1/0752/6435/files/RR327910_1__HM_baf8306d-45b9-49f4-bfc0-6b47ff432ac9.webp?v=1794556341",
+      "run_id": "2026-11-29-2",
+      "pick_no": 7,
+      "first_shown": "2026-11-29",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
     }
   },
   "learned": {
@@ -559,5 +708,43 @@
   "rotation": {
     "index": 4
   },
-  "taste_notes": []
+  "taste_notes": [],
+  "capsule": {
+    "crisp-shirt": {
+      "item_id": null,
+      "title": "White shirt (owned)",
+      "store": null,
+      "date": "2026-11-29"
+    },
+    "texture-shirt": {
+      "item_id": null,
+      "title": "Checkered blue shirt (owned)",
+      "store": null,
+      "date": "2026-11-29"
+    },
+    "jeans-dark": {
+      "item_id": null,
+      "title": "Black jeans (owned)",
+      "store": null,
+      "date": "2026-11-29"
+    },
+    "jeans-light": {
+      "item_id": null,
+      "title": "Mid-blue jeans (owned)",
+      "store": null,
+      "date": "2026-11-29"
+    },
+    "chinos": {
+      "item_id": null,
+      "title": "Beige trousers (owned)",
+      "store": null,
+      "date": "2026-11-29"
+    },
+    "sneakers-other": {
+      "item_id": null,
+      "title": "Black Nike and Skechers sneakers (owned)",
+      "store": null,
+      "date": "2026-11-29"
+    }
+  }
 }

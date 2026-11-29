@@ -121,7 +121,8 @@ def _card(n: int, p: dict, cid: str | None, label: str = "") -> str:
     <div style="font-size:12px;color:{MUTED};margin:0 0 6px">{qline}</div>
     {slot_html}
     {f'<div style="margin:0 0 8px">{why}</div>' if why else ''}
-    {f'<div style="margin:0 0 12px;color:{MUTED}"><b style="color:{INK}">Wear it with:</b> {pairs}</div>' if pairs else ''}
+    {f'<div style="margin:0 0 12px;color:{MUTED}"><b style="color:{INK}">Wear it with:</b> {pairs}</div>' if pairs and not p.get("outfits") else ''}
+    {('<div style="margin:0 0 12px;color:' + MUTED + '"><b style="color:' + INK + '">Two outfits with what you own:</b><ol style="margin:4px 0 0;padding-left:18px">' + "".join(f"<li>{e(o)}</li>" for o in p["outfits"]) + '</ol></div>') if p.get("outfits") else ''}
     <a href="{e(p['url'])}" style="display:inline-block;background:{INK};color:#fff;text-decoration:none;font-weight:600;font-size:13px;padding:8px 14px;border-radius:6px">View at {e(p.get('store',''))} →</a>
    </td>
   </tr>
@@ -163,7 +164,8 @@ def build_email(picks: dict, profile: dict, history: dict, watch: list | None = 
     progress_html = (
         f'<tr><td style="padding:0 0 18px;font:13px/1.5 Helvetica,Arial,sans-serif;color:{MUTED}">'
         f'<b style="color:{INK}">Wardrobe build: {prog["filled"]} of {prog["total"]} essentials</b> '
-        f'({prog["core_filled"]}/{prog["core_total"]} foundations). This week can fill {len(week_slots)} more.'
+        f'({prog["core_filled"]}/{prog["core_total"]} foundations).'
+        + (f' This week can fill {len(week_slots)} more.' if week_slots else '') +
         f'<div style="height:6px;background:{LINE};border-radius:3px;margin-top:6px"><div style="height:6px;width:{max(bar_w,2)}%;background:{ACCENT};border-radius:3px"></div></div>'
         f'</td></tr>')
     p0 = picks.get("plan", {})
@@ -188,13 +190,16 @@ def build_email(picks: dict, profile: dict, history: dict, watch: list | None = 
  {''.join(cards)}
  {f'<tr><td style="padding:0 0 18px;font:14px/1.5 Helvetica,Arial,sans-serif;color:{INK}"><div style="font:600 16px Georgia,serif;margin:0 0 6px">One outfit from this week</div>{outfit}</td></tr>' if outfit else ''}
  {watch_html}
+ {f'<tr><td style="padding:0 0 18px"><div style="padding:14px 16px;background:{ACCENT};border-radius:10px;font:14px/1.5 Helvetica,Arial,sans-serif;color:#fff"><div style="font:600 12px Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.8;margin:0 0 4px">If you only buy one</div>{html.escape(picks["buy_first"])}</div></td></tr>' if picks.get("buy_first") else ''}
  <tr><td style="padding:14px 16px;background:{CARD};border:1px dashed {LINE};border-radius:10px;font:13px/1.6 Helvetica,Arial,sans-serif;color:{MUTED}">{reply_help}</td></tr>
  <tr><td style="padding:14px 0 0;font:11px/1.5 Helvetica,Arial,sans-serif;color:{MUTED}">Prices and stock checked live {html.escape(picks.get('checked_note', 'just before sending'))}; they can change. Size and stock come from each store's own product data.</td></tr>
 </table></td></tr></table></body></html>"""
     plain = [f"Fashion Scout, week of {d}: {focus}", picks.get("intro", ""), ""]
     for i, p in enumerate(items, 1):
         plain += [f"{i}. {p.get('display_name') or p['title']} ({p['store']}) {_inr(p.get('price'))}",
-                  f"   {_size_badge(p)[0]}", f"   {p.get('why','')}", f"   {p['url']}", ""]
+                  f"   {_size_badge(p)[0]}", f"   {p.get('why','')}"] + [f"   Outfit: {o}" for o in p.get("outfits", [])] + [f"   {p['url']}", ""]
+    if picks.get("buy_first"):
+        plain += ["IF YOU ONLY BUY ONE: " + picks["buy_first"], ""]
     plain += ["Reply: '1 love', '2 skip, reason', '3 bought L', '4 save'"]
     (OUT / "digest_preview.html").write_text(
         re.sub(r'src="cid:att(\d+)"', lambda m: f'src="img/{Path(attachments[int(m.group(1))]["filename"]).name}"', body),
