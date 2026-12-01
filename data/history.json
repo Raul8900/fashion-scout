@@ -92,6 +92,21 @@
       "thread_id": "1a2284e3983a386e",
       "message_id": "1a2284e3983a386e",
       "feedback_done": false
+    },
+    {
+      "run_id": "2026-12-01",
+      "date": "2026-12-01",
+      "focus": "quick picks",
+      "picks": [
+        "www.nobero.com:8469548073126",
+        "www.thehouseofrare.com:6799734964295",
+        "www.andamen.com:9165033472213",
+        "www.blackberrys.com:10604307349669",
+        "www.andamen.com:9078381445333"
+      ],
+      "thread_id": "1a2323a51cafb0d3",
+      "message_id": "1a2323a51cafb0d3",
+      "feedback_done": false
     }
   ],
   "items": {
@@ -698,6 +713,118 @@
       "first_shown": "2026-11-29",
       "verdict": null,
       "size_label": "M, L",
+      "times_shown": 1
+    },
+    "www.nobero.com:8469548073126": {
+      "url": "https://www.nobero.com/products/pique-t-shirt-12",
+      "title": "Comfort Pique Classic T-Shirt",
+      "store": "Nobero",
+      "category": "tshirt",
+      "colours": [
+        "black",
+        "burgundy",
+        "green",
+        "blue",
+        "navy",
+        "red"
+      ],
+      "price_at_pick": 899.0,
+      "last_price": 899.0,
+      "image": "https://cdn.shopify.com/s/files/1/0337/9413/0052/files/NavyBlue_544fbb35-b923-47c5-b308-20f1c4ba959b.jpg?v=1763983970",
+      "run_id": "2026-12-01",
+      "pick_no": 1,
+      "first_shown": "2026-12-01",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
+    },
+    "www.thehouseofrare.com:6799734964295": {
+      "url": "https://www.thehouseofrare.com/products/auxfo-mens-shirt-brown",
+      "title": "Rare Rabbit Men's Auxfo Brown Cotton Plain Regular Fit Full Sleeve Button-Down Collar Shirt",
+      "store": "Rare Rabbit",
+      "category": "shirt",
+      "colours": [
+        "brown",
+        "chocolate",
+        "beige",
+        "black",
+        "blue",
+        "green",
+        "orange",
+        "purple",
+        "pink",
+        "yellow",
+        "maroon",
+        "navy",
+        "olive",
+        "red",
+        "rust",
+        "white"
+      ],
+      "price_at_pick": 1838.0,
+      "last_price": 1838.0,
+      "image": "https://cdn.shopify.com/s/files/1/0752/6435/files/AUXFO-BROWN.jpg?v=1743587104",
+      "run_id": "2026-12-01",
+      "pick_no": 2,
+      "first_shown": "2026-12-01",
+      "verdict": null,
+      "size_label": "M-40, L-42",
+      "times_shown": 1
+    },
+    "www.andamen.com:9165033472213": {
+      "url": "https://www.andamen.com/products/khahi-taupe-cotton-melange-overshirt",
+      "title": "Khaki Taupe Cotton Melange Overshirt",
+      "store": "Andamen",
+      "category": "overshirt",
+      "colours": [
+        "khaki",
+        "taupe"
+      ],
+      "price_at_pick": 2499.0,
+      "last_price": 2499.0,
+      "image": "https://cdn.shopify.com/s/files/1/0618/3183/9957/files/01_97345e8b-1cbe-43b0-8530-fec65c6a5d83.jpg?v=1762408015",
+      "run_id": "2026-12-01",
+      "pick_no": 3,
+      "first_shown": "2026-12-01",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
+    },
+    "www.blackberrys.com:10604307349669": {
+      "url": "https://www.blackberrys.com/products/charcoal-grey-crew-neck-textured-sweater-pepper",
+      "title": "Charcoal Grey Crew Neck Textured Sweater - Pepper",
+      "store": "Blackberrys",
+      "category": "sweater",
+      "colours": [
+        "charcoal",
+        "grey"
+      ],
+      "price_at_pick": 3199.0,
+      "last_price": 3199.0,
+      "image": "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/charcoal-grey-crew-neck-textured-sweater-pepper_1_b7579e5b-8a08-4a93-9a43-ba9b84d8ab17.jpg?v=1792394483",
+      "run_id": "2026-12-01",
+      "pick_no": 4,
+      "first_shown": "2026-12-01",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
+    },
+    "www.andamen.com:9078381445333": {
+      "url": "https://www.andamen.com/products/antique-brown-cotton-melange-trousers",
+      "title": "Antique Brown Cotton Melange Trousers",
+      "store": "Andamen",
+      "category": "trousers",
+      "colours": [
+        "brown"
+      ],
+      "price_at_pick": 2625.0,
+      "last_price": 2625.0,
+      "image": "https://cdn.shopify.com/s/files/1/0618/3183/9957/files/01_3444b2a3-a91d-4b26-818c-4bea11c38ea1.jpg?v=1762408268",
+      "run_id": "2026-12-01",
+      "pick_no": 5,
+      "first_shown": "2026-12-01",
+      "verdict": null,
+      "size_label": "32",
       "times_shown": 1
     }
   },
