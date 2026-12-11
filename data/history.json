@@ -107,6 +107,21 @@
       "thread_id": "1a2323a51cafb0d3",
       "message_id": "1a2323a51cafb0d3",
       "feedback_done": false
+    },
+    {
+      "run_id": "2026-12-11",
+      "date": "2026-12-11",
+      "focus": "footwear + comfy bottoms",
+      "picks": [
+        "www.thepantproject.com:15558821707963",
+        "thebearhouse.com:9331350339835",
+        "www.nobero.com:8467916030118",
+        "www.uspoloassn.in:8020834386090",
+        "www.neemans.com:7337182101547"
+      ],
+      "thread_id": "1a26463b83b71b57",
+      "message_id": "1a26463b83b71b57",
+      "feedback_done": false
     }
   ],
   "items": {
@@ -826,6 +841,98 @@
       "verdict": null,
       "size_label": "32",
       "times_shown": 1
+    },
+    "www.thepantproject.com:15558821707963": {
+      "url": "https://www.thepantproject.com/products/slow-brown-relaxed-fit-lounge-pants",
+      "title": "Slow Brown Relaxed Fit Lounge Pants",
+      "store": "The Pant Project",
+      "category": "joggers",
+      "colours": [
+        "brown",
+        "black"
+      ],
+      "price_at_pick": 1990.0,
+      "last_price": 1990.0,
+      "image": "https://cdn.shopify.com/s/files/1/0423/3576/4634/files/FullwithStyling_6c13d9c0-123a-4491-9600-ba3115e56133.jpg?v=1796448703",
+      "run_id": "2026-12-11",
+      "pick_no": 1,
+      "first_shown": "2026-12-11",
+      "verdict": null,
+      "size_label": "32",
+      "times_shown": 1
+    },
+    "thebearhouse.com:9331350339835": {
+      "url": "https://thebearhouse.com/products/nival-gy",
+      "title": "NIVAL-GY",
+      "store": "The Bear House",
+      "category": "trousers",
+      "colours": [
+        "grey"
+      ],
+      "price_at_pick": 1494.0,
+      "last_price": 1494.0,
+      "image": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-NIVAL-GY_1.webp?v=1780308115",
+      "run_id": "2026-12-11",
+      "pick_no": 2,
+      "first_shown": "2026-12-11",
+      "verdict": null,
+      "size_label": "32",
+      "times_shown": 1
+    },
+    "www.nobero.com:8467916030118": {
+      "url": "https://www.nobero.com/products/joggers-tmrw-89",
+      "title": "Urban Piped Joggers",
+      "store": "Nobero",
+      "category": "joggers",
+      "colours": [
+        "brown",
+        "black"
+      ],
+      "price_at_pick": 1299.0,
+      "last_price": 1299.0,
+      "image": "https://cdn.shopify.com/s/files/1/0337/9413/0052/files/ss25joggerfront3_72b3ba6b-3f5e-4231-82ff-bd584b0a7bb9.jpg?v=1745931135",
+      "run_id": "2026-12-11",
+      "pick_no": 3,
+      "first_shown": "2026-12-11",
+      "verdict": null,
+      "size_label": "M, L",
+      "times_shown": 1
+    },
+    "www.uspoloassn.in:8020834386090": {
+      "url": "https://www.uspoloassn.in/products/footwear-men-cenik-suede-sneakers-ifc7dvympiv",
+      "title": "Men Cenik Suede Sneakers",
+      "store": "U.S. Polo Assn.",
+      "category": "sneakers",
+      "colours": [
+        "white"
+      ],
+      "price_at_pick": 2399.0,
+      "last_price": 2399.0,
+      "image": "https://cdn.shopify.com/s/files/1/0617/2137/8986/files/2_088d6e9d-7379-4565-bc8c-b0335f63d79a.jpg?v=1786342726",
+      "run_id": "2026-12-11",
+      "pick_no": 4,
+      "first_shown": "2026-12-11",
+      "verdict": null,
+      "size_label": "UK 9",
+      "times_shown": 1
+    },
+    "www.neemans.com:7337182101547": {
+      "url": "https://www.neemans.com/products/the-weave-loafers-brown",
+      "title": "The Weave Loafers : Brown",
+      "store": "Neeman's",
+      "category": "loafers",
+      "colours": [
+        "brown"
+      ],
+      "price_at_pick": 1799.0,
+      "last_price": 1799.0,
+      "image": "https://cdn.shopify.com/s/files/1/2428/5565/files/ND_-_TWL_-_Brown_Web_Catalog_i.jpg?v=1743878735",
+      "run_id": "2026-12-11",
+      "pick_no": 5,
+      "first_shown": "2026-12-11",
+      "verdict": null,
+      "size_label": "UK 9",
+      "times_shown": 1
     }
   },
   "learned": {
@@ -833,7 +940,7 @@
     "weights": {}
   },
   "rotation": {
-    "index": 4
+    "index": 5
   },
   "taste_notes": [],
   "capsule": {
