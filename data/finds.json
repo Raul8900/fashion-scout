@@ -3,24 +3,41 @@
   "presets": {
     "open-hem-sweatpants": {
       "label": "Open-hem joggers / open-bottom sweatpants",
-      "categories": ["joggers", "trousers"],
+      "categories": [
+        "joggers",
+        "trousers"
+      ],
       "require": "sweat ?pants?|track ?pants?|trackpants|joggers?|lounge ?pants?|french terry|terry|fleece|loopback|knit (pants|trousers)|jersey (pants|trousers)",
       "confirm": "open[- ]?(hem|bottom|leg|ankle|end)|straight[- ]hem|straight[- ]leg|wide[- ]leg|no cuffs?|without cuffs?|un-?cuffed|relaxed straight|flared?|bootcut",
       "reject": "cuffed|cuffs\\b|elasticated (hem|ankle|bottom|cuff)s?|elastic(ated)? (at the )?(hem|ankle|bottom)s?|ribbed (hem|ankle|cuff)s?|rib(bed)? cuffs?|toggle hem|drawcord hem|bungee hem|tapered (fit|leg)|slim fit|skinny|cargo|parachute|denim|jeans|linen|chino|pleated|formal"
     },
     "white-sneakers": {
       "label": "Clean white sneakers",
-      "categories": ["sneakers"],
+      "categories": [
+        "sneakers"
+      ],
       "require": "white|off-white|ecru|cream",
       "confirm": "leather|suede|minimal|clean|court|low[- ]top",
       "reject": "chunky|running|sports? shoe|mesh|graphic|printed|neon|high[- ]top"
     },
     "oxford-shirt": {
       "label": "Oxford button-down shirt",
-      "categories": ["shirt"],
+      "categories": [
+        "shirt"
+      ],
       "require": "oxford",
       "confirm": "button[- ]down|100% cotton|pure cotton",
       "reject": "printed|print|zip|half sleeve|short sleeve|slim fit"
+    },
+    "comfy-bottoms": {
+      "label": "Comfortable lounge / pyjama pants and open-hem track pants",
+      "categories": [
+        "joggers",
+        "trousers"
+      ],
+      "require": "pyjamas?|pajamas?|lounge|sleep|sweat ?pants?|track ?pants?|trackpants|joggers?|french terry|terry|fleece|loopback|knit (pants|trousers)|jersey|drawstring|elastic(ated)? waist",
+      "confirm": "open[- ]?(hem|bottom|leg|ankle)|straight[- ]hem|straight[- ]leg|wide[- ]leg|no cuffs?|without cuffs?|relaxed straight|pyjamas?|pajamas?|lounge",
+      "reject": "cuffed|cuffs\\b|elasticated (hem|ankle|bottom|cuff)s?|elastic(ated)? (at the )?(hem|ankle|bottom)s?|ribbed (hem|ankle|cuff)s?|rib(bed)? cuffs?|toggle hem|drawcord hem|bungee hem|tapered|slim fit|skinny|cargo|parachute|denim|jeans|pleated|formal|graphic|printed|\\bprint\\b|placement|slogan|shorts"
     }
   }
 }

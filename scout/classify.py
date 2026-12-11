@@ -25,7 +25,7 @@ CATEGORY_RULES: list[tuple[str, str]] = [
     ("sweater", r"\bknit(ted)?\b|turtle ?neck|mock ?neck"),
     ("jeans", r"\bjeans?\b|denims?\b(?!.*(shirt|jacket))"),
     ("chinos", r"chinos?|khakis?"),
-    ("joggers", r"joggers?|track ?pants?|trackpants|sweatpants|cargos?|parachute"),
+    ("joggers", r"joggers?|track ?pants?|trackpants|sweatpants|cargos?|parachute|pyjamas?|pajamas?|lounge ?pants?|lounge ?wear|loungewear|sleep ?pants?|lounge pyjama"),
     ("shorts", r"\bshorts?\b|bermudas?"),
     ("trousers", r"trousers?|pants?\b|slacks|korean pants|pleated pants"),
     ("ethnic", r"kurta|sherwani|dhoti|pathani|jodhpuri"),
